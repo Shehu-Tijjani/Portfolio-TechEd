@@ -11,8 +11,8 @@
     />
 
     <link
-      href="https://fonts.googleapis.com/icon?family=Material+Symbols"
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&"
     />
 
     <link
@@ -26,9 +26,12 @@
   <body>
     <header id="home">
       <label for="toggle" id="hamburger-overlay"></label>
+
       <nav>
         <div class="container">
-          <div id="logo"><a href="#home">TJay</a><span>.</span></div>
+          <div id="logo">
+            <a href="#home">TJay<span>.</span></a>
+          </div>
 
           <input type="checkbox" name="toggle" id="toggle" />
 
@@ -83,31 +86,33 @@
     <main>
       <section id="metrics">
         <div class="container">
-          <div class="metric">
-            <svg>
-              <use href="images/experience.svg" />
-            </svg>
-            <div class="text">
-              <h3>8 years job</h3>
-              <p>Experience</p>
+          <div class="metrics-card">
+            <div class="metric">
+              <svg>
+                <use href="images/experience.svg" />
+              </svg>
+              <div class="text">
+                <h3>8 years job</h3>
+                <p>Experience</p>
+              </div>
             </div>
-          </div>
-          <div class="metric">
-            <svg>
-              <use href="images/project.svg" />
-            </svg>
-            <div class="text">
-              <h3>13+ Projects</h3>
-              <p>Completed</p>
+            <div class="metric">
+              <svg>
+                <use href="images/project.svg" />
+              </svg>
+              <div class="text">
+                <h3>13+ Projects</h3>
+                <p>Completed</p>
+              </div>
             </div>
-          </div>
-          <div class="metric">
-            <svg>
-              <use href="images/support.svg" />
-            </svg>
-            <div class="text">
-              <h3>Online 24/7</h3>
-              <p>Support</p>
+            <div class="metric">
+              <svg>
+                <use href="images/support.svg" />
+              </svg>
+              <div class="text">
+                <h3>Online 24/7</h3>
+                <p>Support</p>
+              </div>
             </div>
           </div>
         </div>
@@ -169,7 +174,7 @@
               <div class="icon">
                 <img src="images/aspect-ratio.svg" alt="" srcset="" />
               </div>
-              <h3>Web Responsiveless</h3>
+              <h3>Media Optimization</h3>
               <p>
                 Lorem ipsum dolor sit amet consectetur, adipisicing elit.
                 Doloremque quidem nobis incidunt ratione sapiente officiis
@@ -231,7 +236,7 @@
 
             <div class="tool">
               <div class="skill">
-                <p>Web Responsiveless</p>
+                <p>Media Optimization Tools</p>
                 <p>99%</p>
               </div>
               <div class="skill-bar"></div>
@@ -239,7 +244,7 @@
 
             <div class="tool">
               <div class="skill">
-                <p>SEO Optimization</p>
+                <p>SEO Optimization Tools</p>
                 <p>80%</p>
               </div>
               <div class="skill-bar"></div>
@@ -255,7 +260,7 @@
           <div class="project-wrapper">
             <figure>
               <div class="image">
-                <img src="images/projects/tijjani.jpg" alt="project-1" />
+                <img src="images/projects/tijjani.jpg" alt="project-card" />
               </div>
 
               <div class="description">
@@ -263,7 +268,9 @@
                   <h3 class="name">Portfolio Website</h3>
                   <a href="#"
                     >Live Demo
-                    <span class="material-symbols"> arrow_outward </span></a
+                    <span class="material-symbols-outlined">
+                      arrow_outward
+                    </span></a
                   >
                 </div>
 
@@ -277,7 +284,7 @@
 
             <figure>
               <div class="image">
-                <img src="images/projects/skilled.jpg" alt="project-1" />
+                <img src="images/projects/skilled.jpg" alt="project-card" />
               </div>
 
               <div class="description">
@@ -285,7 +292,9 @@
                   <h3 class="name">Skilled Project</h3>
                   <a href="#"
                     >Live Demo
-                    <span class="material-symbols"> arrow_outward </span></a
+                    <span class="material-symbols-outlined">
+                      arrow_outward
+                    </span></a
                   >
                 </div>
 
@@ -299,7 +308,7 @@
 
             <figure>
               <div class="image">
-                <img src="images/projects/art-gallery.jpg" alt="project-1" />
+                <img src="images/projects/art-gallery.jpg" alt="project-card" />
               </div>
 
               <div class="description">
@@ -307,7 +316,9 @@
                   <h3 class="name">Modern Art Gallery</h3>
                   <a href="#"
                     >Live Demo
-                    <span class="material-symbols"> arrow_outward </span></a
+                    <span class="material-symbols-outlined">
+                      arrow_outward
+                    </span></a
                   >
                 </div>
 
@@ -321,7 +332,10 @@
 
             <figure>
               <div class="image">
-                <img src="images/projects/tech-book-club.jpg" alt="project-1" />
+                <img
+                  src="images/projects/tech-book-club.jpg"
+                  alt="project-card"
+                />
               </div>
 
               <div class="description">
@@ -329,7 +343,9 @@
                   <h3 class="name">Tech Book Club</h3>
                   <a href="#"
                     >Live Demo
-                    <span class="material-symbols"> arrow_outward </span></a
+                    <span class="material-symbols-outlined">
+                      arrow_outward
+                    </span></a
                   >
                 </div>
 
@@ -604,12 +620,9 @@
 
         <div id="middle">
           <div id="left">
-            <div id="logo">Tjay<span>.</span></div>
-
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit.
-              Consectetur deserunt a expedita accusamus. Nemo assumenda adipisci
-              aspernatur error nulla dolore iusto natus.
+              Rorem ipsum dolor sit amet consectetur adipisicing elit.
+              Consectetur deserunt a expedita accusamus.
             </p>
 
             <div id="socials">
@@ -658,7 +671,7 @@
                 <input type="email" placeholder="Email address" />
 
                 <button type="submit" id="icon">
-                  <span class="material-symbols">send</span>
+                  <span class="material-symbols-outlined">send</span>
                 </button>
               </form>
             </div>

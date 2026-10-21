@@ -37,10 +37,6 @@ p {
   flex: 1 1 450px;
 }
 
-#about h2 {
-  /* font-size: 60px; */
-}
-
 #about #right {
   flex: 1 1 450px;
 }
@@ -142,7 +138,6 @@ p {
 
 #hobbies {
   position: relative;
-  z-index: 4;
   background-color: white;
 }
 
@@ -170,7 +165,7 @@ p {
   grid-column-end: 3;
 
   background-image:
-    linear-gradient(to bottom right, rgba(0, 0, 255, 0.5), transparent 40%),
+    linear-gradient(to bottom right, var(--blue-light), transparent 40%),
     url("../images/coding.jpg");
 }
 #hobbies-grid .two {
@@ -179,28 +174,28 @@ p {
   grid-row-end: 3;
 
   background-image:
-    linear-gradient(to bottom right, rgba(0, 0, 255, 0.5), transparent 40%),
+    linear-gradient(to bottom right, var(--blue-light), transparent 40%),
     url("../images/photography.jpg");
 }
 #hobbies-grid .three {
   grid-column: 1;
 
   background-image:
-    linear-gradient(to bottom right, rgba(0, 0, 255, 0.5), transparent 40%),
+    linear-gradient(to bottom right, var(--blue-light), transparent 40%),
     url("../images/travelling.jpg");
 }
 #hobbies-grid .four {
   grid-column: 2;
 
   background-image:
-    linear-gradient(to bottom right, rgba(0, 0, 255, 0.5), transparent 40%),
+    linear-gradient(to bottom right, var(--blue-light), transparent 40%),
     url("../images/cooking.jpg");
 }
 #hobbies-grid .five {
   grid-column: 1;
 
   background-image:
-    linear-gradient(to bottom right, rgba(0, 0, 255, 0.5), transparent 40%),
+    linear-gradient(to bottom right, var(--blue-light), transparent 40%),
     url("../images/gaming.jpg");
   background-position: bottom;
   background-repeat: no-repeat;
@@ -211,7 +206,7 @@ p {
   grid-column-end: 4;
 
   background-image:
-    linear-gradient(to bottom right, rgba(0, 0, 255, 0.5), transparent 40%),
+    linear-gradient(to bottom right, var(--blue-light), transparent 40%),
     url("../images/reading.jpg");
 }
 

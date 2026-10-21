@@ -61,22 +61,21 @@ p {
 
 .btn {
   padding: 13px 35px;
-  color: var(--blue);
+  color: white;
   border-radius: 50px;
-  transition: all 0.3s ease;
-  font-weight: 600;
+  font-weight: 500;
   background-image: var(--blue-gradient);
+  transition: all 0.3s ease;
 }
 
 .btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 5px 15px var(--blue-lighter);
+  box-shadow: 8px 8px 20px 5px var(--blue-lighter);
 }
 
 .lg-text {
   text-align: center;
   margin-bottom: 50px;
-  font-size: 50px;
   font-size: clamp(40px, 6vw, 50px);
 }
 
@@ -88,9 +87,9 @@ header {
   height: 100vh;
   min-height: max-content;
   max-height: 1000px;
+  max-height: 1300px;
   display: flex;
   flex-direction: column;
-  background-color: var(--blue-lightest);
 }
 
 nav {
@@ -100,7 +99,7 @@ nav {
   width: 100vw;
   z-index: 3;
   background-color: white;
-  box-shadow: 0 0 25px 3;
+  box-shadow: 0 0 50px 10px var(--blue-lightest);
 }
 
 nav .container {
@@ -116,7 +115,7 @@ nav .container {
 @media screen and (max-width: 700px) {
   nav .container {
     max-height: 70px;
-    padding: 18px;
+    padding: 20px;
     transition: max-height 0.3s ease-in-out;
   }
 
@@ -125,13 +124,13 @@ nav .container {
   }
 }
 
-#logo {
+nav #logo {
   font-weight: 900;
   line-height: 1;
   font-size: 30px;
 }
 
-#logo span {
+nav #logo span {
   color: var(--blue);
   font-size: 40px;
   line-height: 0.5;
@@ -145,25 +144,15 @@ nav .container {
   display: none;
 }
 
-#hamburger-overlay {
-  position: fixed;
-  left: 0;
-  top: 0;
-  height: 100vh;
-  width: 100vw;
-  background-color: transparent;
-  z-index: 3;
-  display: none;
-}
-
 @media screen and (max-width: 700px) {
   #hamburger-icon {
-    height: 25px;
-    width: 25px;
+    height: 20px;
+    width: 20px;
     overflow: hidden;
     cursor: pointer;
     display: flex;
   }
+
   #hamburger-icon:hover {
     fill: var(--blue);
   }
@@ -178,8 +167,20 @@ nav .container {
   nav:has(#toggle:checked) #close {
     transform: translateX(-100%);
   }
+}
 
-  body:has(#toggle:checked) #hamburger-overlay {
+#hamburger-overlay {
+  height: 100vh;
+  width: 100vw;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 2;
+  display: none;
+}
+
+@media screen and (max-width: 700px) {
+  header:has(#toggle:checked) #hamburger-overlay {
     display: block;
   }
 }
@@ -191,8 +192,8 @@ nav .container ul {
 
 @media screen and (max-width: 700px) {
   nav .container ul {
+    flex-basis: 100%;
     flex-direction: column;
-    flex: 100%;
     text-align: center;
     margin-top: 20px;
     gap: 0;
@@ -245,9 +246,9 @@ nav .container ul li a:hover::before {
 }
 
 #hero {
-  flex: 1;
+  flex-grow: 1;
   overflow: hidden;
-  min-height: max-content;
+  background-color: var(--blue-lightest);
 }
 
 #hero .container {
@@ -256,7 +257,6 @@ nav .container ul li a:hover::before {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  padding-top: 120px;
 }
 
 @media screen and (max-width: 1040px) {
@@ -295,7 +295,7 @@ nav .container ul li a:hover::before {
 
 @media screen and (max-width: 700px) {
   #hero #details h1 {
-    font-size: clamp(30px, 16vw, 80px);
+    font-size: clamp(30px, 15vw, 95px);
   }
 }
 
@@ -318,22 +318,16 @@ nav .container ul li a:hover::before {
 }
 
 #hero #details #btn-wrapper .btn {
-  flex: 1;
-  min-width: max-content;
+  flex: 1 1 auto;
   transition: all 0.3s ease;
-}
-
-#hero #details #btn-wrapper .btn:first-of-type {
-  background-image: var(--blue-gradient);
-  color: white;
-  font-weight: 500;
 }
 
 #hero #details #btn-wrapper .btn:last-of-type {
   outline: 2px solid var(--blue);
   outline-offset: -2px;
-  background-image: none;
+  background: none;
   color: var(--blue);
+  font-weight: 600;
 }
 
 #hero #illustration {
@@ -342,8 +336,6 @@ nav .container ul li a:hover::before {
 
 #hero #illustration #image {
   max-width: 700px;
-  width: 100%;
-  height: 100%;
   margin: auto;
   margin-bottom: -280px;
   position: relative;
@@ -358,7 +350,6 @@ nav .container ul li a:hover::before {
 
 #hero #illustration #image img {
   width: 100%;
-  height: auto;
 }
 
 #hero #illustration #image #bg-circles {
@@ -407,28 +398,27 @@ nav .container ul li a:hover::before {
   top: -20%;
 }
 
-#metrics {
-  position: relative;
-  margin-bottom: -70px;
+#metrics .container {
+  padding: 0;
 }
 
-#metrics .container {
-  padding: 30px 50px;
-  transform: translateY(-70px);
-  width: 80%;
-  max-width: 1200px;
-  box-shadow: 0 5px 15px var(--blue-lightest);
-  background-color: #ffffff5e;
-  backdrop-filter: blur(20px);
-  border-radius: 150px;
+#metrics .metrics-card {
   display: flex;
   justify-content: space-around;
   flex-wrap: wrap;
   gap: 20px;
+  padding: 30px;
+  box-shadow: 0 5px 15px var(--blue-lightest);
+  width: 80%;
+  margin: auto;
+  margin-top: -55px;
+  background-color: #ffffff5e;
+  backdrop-filter: blur(20px);
+  border-radius: 150px;
 }
 
 @media screen and (max-width: 700px) {
-  #metrics .container {
+  #metrics .metrics-card {
     border-radius: 30px;
   }
 }
@@ -436,8 +426,9 @@ nav .container ul li a:hover::before {
 #metrics .metric {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 15px;
-  flex: 0 1 200px;
+  flex: 0 0 200px;
 }
 
 #metrics .metric p {
@@ -445,11 +436,15 @@ nav .container ul li a:hover::before {
 }
 
 #metrics svg {
-  height: 70px;
-  width: 70px;
-  background-color: var(--blue-lightest);
+  height: 55px;
+  width: 55px;
+  background: var(--blue-gradient);
   padding: 9px;
   border-radius: 50%;
+
+  fill: #fff;
+  stroke: #fff;
+  stroke-width: 20px;
 }
 
 #metrics .text {
@@ -459,24 +454,21 @@ nav .container ul li a:hover::before {
 #services .container {
   display: flex;
   flex-wrap: wrap;
-  overflow: scroll;
-  gap: 15px;
+  row-gap: 50px;
 }
 
 #services .lg-text {
-  flex: 0.5 1 300px;
+  flex-basis: 20vw;
   text-align: left;
   margin: 0;
-  padding: 15px 0;
 }
 
 #services #scroll-track {
-  flex: 2 1 800px;
-  padding: 15px 0;
+  flex: 1 1 800px;
 
   display: flex;
   gap: 30px;
-  overflow-x: scroll;
+  overflow: scroll;
 
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
@@ -490,14 +482,12 @@ nav .container ul li a:hover::before {
   left: 0;
   background-color: var(--blue-lighter);
   height: 2px;
-  width: calc(400px * 6);
+  width: calc(clamp(0px, 85vw, 400px) * 6);
   z-index: -1;
 }
 
 #services #scroll-track .service {
-  flex: 1 0 85vw;
-  min-width: 200px;
-  max-width: 400px;
+  flex: 1 0 clamp(0px, 85vw, 400px);
 
   padding: 40px;
   text-align: center;
@@ -511,8 +501,6 @@ nav .container ul li a:hover::before {
 }
 
 #services #scroll-track .service .icon {
-  display: inline-block;
-  border-radius: 50%;
   margin-bottom: 10px;
 }
 
@@ -535,14 +523,13 @@ nav .container ul li a:hover::before {
 
 #proficiency #tools {
   display: grid;
-  row-gap: 20px;
-  column-gap: 40px;
-  grid-template-columns: repeat(auto-fit, minmax(calc(250px + 15%), 1fr));
+  gap: 40px;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(clamp(0px, 44.3vw, 500px), 1fr)
+  );
 
   font-weight: 600;
-}
-
-#proficiency .tool {
 }
 
 #proficiency .tool .skill {
@@ -552,9 +539,9 @@ nav .container ul li a:hover::before {
 
 #proficiency .tool .skill-bar {
   height: 10px;
-  width: 100%;
+  /* width: 100%; */
   background-color: var(--blue-light);
-  border-radius: 50px;
+  border-radius: 10px;
   position: relative;
   overflow: hidden;
 }
@@ -593,20 +580,20 @@ nav .container ul li a:hover::before {
 }
 
 #projects .project-wrapper {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: clamp(20px, 3vw, 50px);
+  display: grid;
+  gap: 40px;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(clamp(0px, 44.3vw, 500px), 1fr)
+  );
 }
 
 #projects figure {
-  flex: calc((100% / 2) - 50px);
-  min-width: calc(250px + 15%);
   padding: 20px;
   border-radius: 20px;
   box-shadow: 0 0 15px 5px var(--blue-lightest);
   transition: all 0.5s ease;
-  outline: 0.5px solid rgba(255, 255, 255, 0);
+  outline: 0 solid transparent;
 }
 
 #projects figure:hover {
@@ -615,26 +602,19 @@ nav .container ul li a:hover::before {
 }
 
 #projects figure .image {
-  max-height: 300px;
-  width: 100%;
+  max-height: 350px;
   border-radius: 15px;
-  background-size: cover;
-  background-position: center;
   overflow: hidden;
   margin-bottom: 20px;
   background: linear-gradient(to bottom, var(--blue-lighter) 60%, white 100%);
 }
 
 #projects figure .image img {
+  width: 100%;
+  display: block;
+  /* vertical-align: bottom; */
   position: relative;
   z-index: -1;
-  object-fit: contain;
-}
-
-#projects figure .image img {
-  height: 100%;
-  width: 100%;
-  object-fit: cover;
 }
 
 #projects figure .description {
@@ -656,10 +636,6 @@ nav .container ul li a:hover::before {
 }
 
 #projects figure .description .top a {
-  line-height: 1;
-  display: flex;
-  align-items: flex-end;
-  gap: 5px;
   transition: color 0.3s ease;
 }
 
@@ -671,6 +647,7 @@ nav .container ul li a:hover::before {
   color: var(--blue);
   font-size: 16px;
   transition: transform 0.3s ease;
+  vertical-align: middle;
 }
 
 #projects figure .description .top a:hover span {
@@ -752,7 +729,6 @@ nav .container ul li a:hover::before {
 }
 
 #testimonials #slider #track figure .client img {
-  display: inline-block;
   border-radius: 50%;
   background-color: var(--blue-lightest);
   height: 60px;
@@ -768,7 +744,7 @@ footer .container {
   padding: 30px 20px;
   display: flex;
   flex-direction: column;
-  gap: 60px;
+  gap: 50px;
 }
 
 footer #top {
@@ -813,13 +789,10 @@ footer #middle {
 }
 
 footer #middle #left {
+  font-weight: 600;
   flex: 1 1 300px;
   margin-right: auto;
   max-width: 600px;
-}
-
-footer #middle #left #logo {
-  margin-bottom: 25px;
 }
 
 footer #middle #left #socials {
@@ -829,7 +802,7 @@ footer #middle #left #socials {
 }
 
 footer #middle #left #socials a {
-  background-color: var(--blue);
+  background-image: var(--blue-gradient);
   color: white;
   padding: 5px;
   border-radius: 3px;
@@ -839,9 +812,7 @@ footer #middle #left #socials a {
 }
 
 footer #middle #left #socials a:hover {
-  background-color: white;
-  color: var(--blue);
-  outline: 1px solid var(--blue);
+  transform: translateY(-2px);
 }
 
 footer #middle #left #socials i {
@@ -903,7 +874,6 @@ footer #middle #news-mail input:focus {
 }
 
 footer #middle #news-mail #icon {
-  display: inline-block;
   border: none;
   background-image: var(--blue-gradient);
   color: white;
