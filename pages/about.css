@@ -1,25 +1,10 @@
-::-webkit-scrollbar {
-  display: none;
-}
-
-p {
-  font-size: 18px;
-  line-height: 1.7;
-}
-
 .lg-text {
   margin-bottom: 20px;
   text-align: left;
 }
 
-#about {
-  position: relative;
-  z-index: 1;
-}
-
 #about .container {
-  padding-top: 180px;
-
+  padding-top: 200px;
   display: flex;
   align-items: center;
   column-gap: 30px;
@@ -42,13 +27,8 @@ p {
 }
 
 #about #image {
-  max-width: 400px;
-  /* 
-  max-height: 400px; */
-  /* height: 100vh; */
+  max-width: 450px;
   aspect-ratio: 1/1;
-  width: 100%;
-  background-color: rgba(0, 0, 255, 0.027);
   border-radius: 50%;
   margin: auto;
   border: 10px solid var(--blue);
@@ -80,7 +60,6 @@ p {
 }
 
 #experience .container {
-  position: relative;
 }
 
 #experience #jobs {
@@ -89,7 +68,7 @@ p {
 
 #experience #jobs #sticky-line {
   position: sticky;
-  margin-left: 30px;
+  margin-left: 35px;
   top: 40px;
   width: 3px;
   height: 400px;
@@ -106,7 +85,7 @@ p {
   height: 400px;
   width: 5px;
   top: 0;
-  left: 29px;
+  left: 33px;
   z-index: -1;
 }
 
@@ -118,7 +97,7 @@ p {
 }
 
 #experience #jobs .job h2 {
-  font-size: 60px;
+  font-size: 65px;
   background-color: white;
   line-height: 1.2;
 }
