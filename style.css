@@ -495,7 +495,7 @@ nav .container ul li a:hover::before {
   outline-offset: -15px;
   background-color: white;
 
-  scroll-snap-align: center;
+  scroll-snap-align: start;
 }
 
 #services #scroll-track .service .icon {
